@@ -1,0 +1,55 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local datasets (do not publish MVTec or derived copies)
+datasets/MVTecAD/
+datasets/yolo_screw/
+datasets/test/
+数据集/
+runs/
+
+# Training / demo outputs and large artifacts
+outputs/
+results/
+lightning_logs/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.engine
+yolo11*.pt
+yolo26*.pt
+yolov8*.pt
+
+# Ultralytics / tooling caches
+.ultralytics/
+wandb/
+.cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/

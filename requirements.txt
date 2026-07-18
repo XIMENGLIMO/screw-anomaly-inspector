@@ -1,0 +1,5 @@
+anomalib>=2.2,<3
+tensorboard>=2.18
+gradio>=6.20,<7
+ultralytics>=8.3,<9
+pillow>=10.0
